@@ -15,12 +15,33 @@
       "招募过滤",
       "黑名单"
     ],
-    "Changelog": "- 7.58hf",
     "LastUpdate": 1796128884,
     "DownloadCount": 421221,
-    "DownloadLinkInstall": "https://github.com/decorwdyun/PFRadar/releases/download/1.6.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/decorwdyun/PFRadar/releases/download/1.6.0.0/latest.zip",
-    "AssemblyVersion": "1.6.0.0"
+    "DownloadLinkInstall": "https://github.com/decorwdyun/PFRadar/releases/download/1.6.0.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/decorwdyun/PFRadar/releases/download/1.6.0.1/latest.zip",
+    "AssemblyVersion": "1.6.0.1"
+  },
+  {
+    "Author": "decorwdyun",
+    "Name": "PFRadar (API 13)",
+    "InternalName": "PFRadar",
+    "Punchline": "透视队员招募 无需进队即可获取队内的成员信息，支持 FFLogs 战力查询，免费插件，请勿倒卖",
+    "Description": "稿子退散（爬）！",
+    "ApplicableVersion": "any",
+    "IconUrl": "https://raw.githubusercontent.com/decorwdyun/DalamudPlugins/main/PFRadar/icon.png",
+    "Tags": [
+      "PFRadar",
+      "PFClassifier",
+      "sumemo",
+      "招募",
+      "招募过滤",
+      "黑名单"
+    ],
+    "LastUpdate": 1796128884,
+    "DownloadCount": 421221,
+    "DownloadLinkInstall": "https://github.com/decorwdyun/PFRadar/releases/download/1.6.0.1/latest-API13.zip",
+    "DownloadLinkUpdate": "https://github.com/decorwdyun/PFRadar/releases/download/1.6.0.1/latest-API13.zip",
+    "AssemblyVersion": "1.6.0.1"
   },
   {
     "Author": "veyn, decorwdyun(汉化)",
