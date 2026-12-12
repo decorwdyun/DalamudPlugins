@@ -15,6 +15,7 @@
       "招募过滤",
       "黑名单"
     ],
+    "DalamudApiLevel": 15,
     "LastUpdate": 1796128884,
     "DownloadCount": 421221,
     "DownloadLinkInstall": "https://github.com/decorwdyun/PFRadar/releases/download/1.6.0.1/latest.zip",
@@ -37,6 +38,7 @@
       "招募过滤",
       "黑名单"
     ],
+    "DalamudApiLevel": 13,
     "LastUpdate": 1796128884,
     "DownloadCount": 421221,
     "DownloadLinkInstall": "https://github.com/decorwdyun/PFRadar/releases/download/1.6.0.1/latest-API13.zip",
