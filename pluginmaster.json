@@ -15,12 +15,13 @@
       "招募过滤",
       "黑名单"
     ],
+    "Changelog": "- 修正与最新版橙月/DR的兼容性问题",
     "DalamudApiLevel": 15,
     "LastUpdate": 1796128884,
     "DownloadCount": 421221,
-    "DownloadLinkInstall": "https://github.com/decorwdyun/PFRadar/releases/download/1.6.0.1/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/decorwdyun/PFRadar/releases/download/1.6.0.1/latest.zip",
-    "AssemblyVersion": "1.6.0.1"
+    "DownloadLinkInstall": "https://github.com/decorwdyun/PFRadar/releases/download/1.6.0.2/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/decorwdyun/PFRadar/releases/download/1.6.0.2/latest.zip",
+    "AssemblyVersion": "1.6.0.2"
   },
   {
     "Author": "decorwdyun",
