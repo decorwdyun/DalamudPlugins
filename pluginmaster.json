@@ -84,13 +84,13 @@
       "汉化",
       "翻译"
     ],
-    "Changelog": "[自动构建]\n-性能优化\n- 代理池调整 移除失效代理\n- 主库插件翻译更新",
+    "Changelog": "[自动构建]\n-适配新版土月插件管理器",
     "RepoUrl": "https://github.com/decorwdyun/FuckDalamudCN",
     "LastUpdate": "1795790994",
-    "DownloadLinkInstall": "https://github.com/decorwdyun/FuckDalamudCN/releases/download/v2.1.0.0/FuckDalamudCN-2.1.0.0.zip",
-    "DownloadLinkUpdate": "https://github.com/decorwdyun/FuckDalamudCN/releases/download/v2.1.0.0/FuckDalamudCN-2.1.0.0.zip",
-    "AssemblyVersion": "2.1.0.0",
-    "DownloadCount": 235145,
+    "DownloadLinkInstall": "https://github.com/decorwdyun/FuckDalamudCN/releases/download/v2.2.0.0/FuckDalamudCN-2.2.0.0.zip",
+    "DownloadLinkUpdate": "https://github.com/decorwdyun/FuckDalamudCN/releases/download/v2.2.0.0/FuckDalamudCN-2.2.0.0.zip",
+    "AssemblyVersion": "2.2.0.0",
+    "DownloadCount": 261121,
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "IconUrl": "https://raw.githubusercontent.com/decorwdyun/DalamudPlugins/main/FastDalamudCN/icon.png"
